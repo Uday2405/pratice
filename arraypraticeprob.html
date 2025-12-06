@@ -4,10 +4,92 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <style>
+    .js-style{
+      background-color: black;
+      color: white;
+    }
+    .less{
+      color: red;
+    }
+  </style>
 </head>
 <body>
+  <!-- <button onclick="
+    fun('.js-gaming');" class="js-gaming">Gaming</button>
+  <button onclick="
+  fun('.js-music');" class="js-music">Music</button>
+  <button onclick="
+  fun('.js-tech');" class="js-tech">Tech</button> -->
+<input type="number" class="js-input">
+<button onclick="fun();">Calculate</button>
+<p class="js-p"></p>
+
+
+
   
   <script>
+
+let pElement=document.querySelector('.js-p');
+function fun(){
+  
+  let inputElement=document.querySelector('.js-input');
+  if(inputElement.value<0){
+    lessthanzero();
+  }
+  else if(inputElement.value>40){
+
+    pElement.innerHTML=`$${inputElement.value}`;
+  }
+  else{
+    const cost=Number((inputElement.value*100)+1000);
+    
+    pElement.innerHTML=`$${cost/100}`;
+  }
+}
+function lessthanzero(){
+
+  pElement.classList.add('less');
+  pElement.innerHTML=`LEss than zero can't handle`;
+}
+
+
+
+
+
+
+
+
+
+    // function fun(selector){
+    //   let selectorElement=document.querySelector(selector);
+
+    //   if(!selectorElement.classList.contains('js-style')){
+    //     removeprevious();
+    //     selectorElement.classList.add('js-style');
+        
+    //   }
+    //   else{
+    //     selectorElement.classList.remove('js-style');
+    //   }
+
+
+    //   }
+    //   function removeprevious (){
+
+    //     const removepreviousElement=document.querySelector('.js-style');
+    //     if(removepreviousElement){
+    //     removepreviousElement.classList.remove('js-style');
+    //     }
+    //   }
+ 
+    
+
+
+
+
+
+
     // const array=[10,20,30];
 
 
@@ -85,30 +167,30 @@
       
     
     // }console.log(count);
-    let max=0;
-    let min=0;
-    function findmaxmin(array){
-      for(let i=0;i<array.length;i++){
-        if(max<array[i]){
+    // let max=0;
+    // let min=0;
+    // function findmaxmin(array){
+    //   for(let i=0;i<array.length;i++){
+    //     if(max<array[i]){
 
-          max=array[i];
-        }
-        else{
-          max=max;
-        }
+    //       max=array[i];
+    //     }
+    //     else{
+    //       max=max;
+    //     }
 
-        if(min>array[i]){
-          min=array[i];
-        }
-        else{
-          min=min;
-        }
+    //     if(min>array[i]){
+    //       min=array[i];
+    //     }
+    //     else{
+    //       min=min;
+    //     }
 
-      }
-      console.log(min);
-      console.log(max);
-    }
-    findmaxmin([344,577,7,83,221]);
+    //   }
+    //   console.log(min);
+    //   console.log(max);
+    // }
+    // findmaxmin([344,577,7,83,221]);
 
   </script>
   

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <style>
+    body{
+      text-align: center;
+    }
+    .butt{
+      background-color: black;
+      color:white;
+      border-radius: 100px;
+      padding: 25px;
+      margin: 5px;
+      font-weight: bold;
+      font-size: large;
+    }
+    .display{
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<p class="js-p display"></p>
+
+<!-- ROW 1 -->
+<p>
+  <button class="butt" onclick="press('1')">1</button>
+  <button class="butt" onclick="press('2')">2</button>
+  <button class="butt" onclick="press('3')">3</button>
+  <button class="butt" onclick="press('+')">+</button>
+</p>
+
+<!-- ROW 2 -->
+<p>
+  <button class="butt" onclick="press('4')">4</button>
+  <button class="butt" onclick="press('5')">5</button>
+  <button class="butt" onclick="press('6')">6</button>
+  <button class="butt" onclick="press('-')">-</button>
+</p>
+
+<!-- ROW 3 -->
+<p>
+  <button class="butt" onclick="press('7')">7</button>
+  <button class="butt" onclick="press('8')">8</button>
+  <button class="butt" onclick="press('9')">9</button>
+  <button class="butt" onclick="press('*')">*</button>
+</p>
+
+<!-- ROW 4 -->
+<p>
+  <button class="butt" onclick="press('0')">0</button>
+  <button class="butt" onclick="press('.')">.</button>
+  <button class="butt" onclick="calculate()">=</button>
+  <button class="butt" onclick="press('/')">/</button>
+</p>
+
+<!-- CLEAR -->
+<p>
+  <button class="butt" onclick="clearDisplay()">Clear</button>
+</p>
+
+<script>
+  let expression = "";
+  let pElement = document.querySelector('.js-p');
+
+  function press(value){
+    expression += value;
+    pElement.innerHTML = expression;
+  }
+
+  function calculate(){
+    try{
+      expression = eval(expression);
+      pElement.innerHTML = expression;
+    }
+    catch(e){
+      pElement.innerHTML = "Error";
+      expression = "";
+    }
+  }
+
+  function clearDisplay(){
+    expression = "";
+    pElement.innerHTML = "";
+  }
+</script>
+
+</body>
+</html>
