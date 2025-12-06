@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .js-list{
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <input type="text" placeholder="enter price of things" class="js-input" onkeydown="handlekey(event);">
+  <button onclick="clickk();">Calculate</button>
+  <p class="js-para"></p>
+
+  <script>
+    let cart=0;
+    function clickk(){
+      let inputElement=document.querySelector('.js-input');
+      let inputElement2=document.querySelector('.js-para');
+      let value=Number(inputElement.value);
+
+      if(value<40 && value>0){
+        inputElement2.classList.remove('js-list');
+        cart=(cart+value);
+        inputElement2.innerHTML=(cart);
+      }
+      else if(value<0){
+        inputElement2.innerHTML=`Error: cost can't be added less than $0`;
+        inputElement2.classList.add('js-list');
+      }
+      else{
+inputElement2.classList.remove('js-list');
+        inputElement2.innerHTML=value;
+      }
+      
+    }
+    function handlekey(event){
+      if(event.key==='Enter'){
+        clickk();
+      }
+    }
+  </script>
+</body>
+</html>

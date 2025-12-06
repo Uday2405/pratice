@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 100px;
+            height: 50px;
+            margin-top: 10px;;
+            margin-left: 10px;
+        }
+        header{
+            background-color: black;
+            display: grid ;
+            grid-template-columns:30% 70% ;
+            height: 80px;
+       
+            
+            
+        } 
+
+        .row{
+            display: grid;
+            grid-template-columns: 20% 25% 25% 30%;
+        }
+          
+        /* nav.a{
+            margin-top: 10px;
+            text-align: right;
+            
+        } */
+        footer{
+            background-color: white;
+        }
+        nav.section,col-md-4 col-sm-12 pad-10{
+            display: grid;
+            grid-template-columns: 33% 33% 33%;
+        }
+        /* a{
+            margin-right: 150px;
+        } */
+        body{
+            margin-top: 0;
+            margin-left: 0;
+            margin-right: 0;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./Images/Asta .jpg" alt="Asta.jpg">
+        <nav>
+        <a href="./welcome.html">Welcome</a>
+        <a href="./anchor.html">Anchor</a>
+        <a href="./list.html">Lists</a>
+        <a href="./tables.html">Tables</a>
+        <input type="button" value="Logout"></nav>
+    </header>
+    <footer>
+
+
+    <div class="row">
+		<div class="col-md-3 col-sm-12">
+			<div class="mB-10">
+				<img src="https://www.achieversit.com/assets/images/AIT-white.jpg" alt="AcheiversIT">
+			</div>
+			<div>
+				<p class="text-lightgrey justify footer-font">AchieversIT - Provides a wide group of opportunities
+					for freshers and Experienced candidate who can develop their skills and build their career
+					opportunities across multiple Companies.</p>
+			</div>
+		</div>
+		<div class="col-md-9">
+			<div class="row">
+				<hr class="clearfix w-100 d-md-none">
+				<div class="col-md-3 col-sm-6  mx-auto pad-20  ">
+					<!-- Links -->
+					<h5 class="font-weight-bold text-uppercase mt-3 mb-4 footer-font">COMPANY</h5>
+					<ul class="list-unstyled m-20">
+						<li>
+							<a href="https://www.achieversit.com/">Home</a>
+						</li>
+						<li>
+							<a href="https://www.achieversit.com/placement-page.html">Placements</a>
+						</li>
+						<li>
+							<a href="https://www.achieversit.com/corporate-training-page.html">Corporate Training</a>
+						</li>
+						<!--<li>-->
+						<!--                          <a href="https://www.achieversit.com/blog-page.html">blog</a>-->
+						<!--                  </li>-->
+						<!--<li><a class="blog-menu" href="https://www.achieversit.com/blogs">Blog</a> </li>-->
+						<li>
+							<a href="javascript:void();" onclick="contactus('footer_block_contact_us','Contact Us')">Contact US</a>
+						</li>
+					</ul>
+				</div>
+				<hr class="clearfix w-100 d-md-none">
+				<div class="col-md-4 col-sm-6 mx-auto pad-20">
+					<h5 class="font-weight-bold text-uppercase mt-3 mb-4 text-white">TRENDING COURSES</h5>
+					<ul class="list-unstyled ">
+						<li>
+							<a href="https://www.achieversit.com/ui-development-training-course-institute-in-bangalore">UI
+								Development Course</a>
+						</li>
+						<li>
+							<a href="https://www.achieversit.com/angular-training-course-institute-in-bangalore">Angular JS
+								Course</a>
+						</li>
+						<li>
+							<a href="https://www.achieversit.com/react-training-training-course-institute-in-bangalore">React
+								JS Course</a>
+						</li>
+						<li>
+							<a href="https://www.achieversit.com/digital-marketing-training-course-in-bangalore">Digital
+								Marketing Course </a>
+						</li>
+						<li>
+							<a href="https://www.achieversit.com/python-training-course-institute-in-bangalore">Python
+								Course </a>
+						</li>
+					</ul>
+				</div>
+				<!-- Grid column -->
+				<hr class="clearfix w-100 d-md-none ">
+                <div class="row">
+				<div class="col-md-4 col-sm-12 pad-10">
+					<h5 class="font-weight-bold text-uppercase mt-3 mb-4 text-white">CONTACT INFO</h5>
+					<ul class="list-unstyled text-white justify">
+						<li class="d-flex">
+							<span class="pad-10 font-12"><svg class="svg-inline--fa fa-map-marked-alt fa-w-18 font-20" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="map-marked-alt" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M288 0c-69.59 0-126 56.41-126 126 0 56.26 82.35 158.8 113.9 196.02 6.39 7.54 17.82 7.54 24.2 0C331.65 284.8 414 182.26 414 126 414 56.41 357.59 0 288 0zm0 168c-23.2 0-42-18.8-42-42s18.8-42 42-42 42 18.8 42 42-18.8 42-42 42zM20.12 215.95A32.006 32.006 0 0 0 0 245.66v250.32c0 11.32 11.43 19.06 21.94 14.86L160 448V214.92c-8.84-15.98-16.07-31.54-21.25-46.42L20.12 215.95zM288 359.67c-14.07 0-27.38-6.18-36.51-16.96-19.66-23.2-40.57-49.62-59.49-76.72v182l192 64V266c-18.92 27.09-39.82 53.52-59.49 76.72-9.13 10.77-22.44 16.95-36.51 16.95zm266.06-198.51L416 224v288l139.88-55.95A31.996 31.996 0 0 0 576 426.34V176.02c0-11.32-11.43-19.06-21.94-14.86z"></path></svg><!-- <i class="fas fa-map-marked-alt font-20"></i> --></span><span class="pad-5 font-15"> #63, 1<sup>st</sup> Floor, 16<sup>th</sup> Main, 8<sup>th</sup>
+								Cross,BTM 1<sup>st</sup> Stage, Bangalore, India - 560029</span>
+						</li>
+						<li class="d-flex">
+							<span class="pad-10 font-12"><svg class="svg-inline--fa fa-phone-volume fa-w-12 font-20" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="phone-volume" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg=""><path fill="currentColor" d="M97.333 506.966c-129.874-129.874-129.681-340.252 0-469.933 5.698-5.698 14.527-6.632 21.263-2.422l64.817 40.513a17.187 17.187 0 0 1 6.849 20.958l-32.408 81.021a17.188 17.188 0 0 1-17.669 10.719l-55.81-5.58c-21.051 58.261-20.612 122.471 0 179.515l55.811-5.581a17.188 17.188 0 0 1 17.669 10.719l32.408 81.022a17.188 17.188 0 0 1-6.849 20.958l-64.817 40.513a17.19 17.19 0 0 1-21.264-2.422zM247.126 95.473c11.832 20.047 11.832 45.008 0 65.055-3.95 6.693-13.108 7.959-18.718 2.581l-5.975-5.726c-3.911-3.748-4.793-9.622-2.261-14.41a32.063 32.063 0 0 0 0-29.945c-2.533-4.788-1.65-10.662 2.261-14.41l5.975-5.726c5.61-5.378 14.768-4.112 18.718 2.581zm91.787-91.187c60.14 71.604 60.092 175.882 0 247.428-4.474 5.327-12.53 5.746-17.552.933l-5.798-5.557c-4.56-4.371-4.977-11.529-.93-16.379 49.687-59.538 49.646-145.933 0-205.422-4.047-4.85-3.631-12.008.93-16.379l5.798-5.557c5.022-4.813 13.078-4.394 17.552.933zm-45.972 44.941c36.05 46.322 36.108 111.149 0 157.546-4.39 5.641-12.697 6.251-17.856 1.304l-5.818-5.579c-4.4-4.219-4.998-11.095-1.285-15.931 26.536-34.564 26.534-82.572 0-117.134-3.713-4.836-3.115-11.711 1.285-15.931l5.818-5.579c5.159-4.947 13.466-4.337 17.856 1.304z"></path></svg><!-- <i class="fas fa-phone-volume font-20"></i> --> </span><span class="pad-10 font-15"> India : +91 8431-040-457</span>
+						</li>
+						<li class="d-flex">
+							<span class="pad-10 font-12"><svg class="svg-inline--fa fa-envelope-open-text fa-w-16 font-20" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="envelope-open-text" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M176 216h160c8.84 0 16-7.16 16-16v-16c0-8.84-7.16-16-16-16H176c-8.84 0-16 7.16-16 16v16c0 8.84 7.16 16 16 16zm-16 80c0 8.84 7.16 16 16 16h160c8.84 0 16-7.16 16-16v-16c0-8.84-7.16-16-16-16H176c-8.84 0-16 7.16-16 16v16zm96 121.13c-16.42 0-32.84-5.06-46.86-15.19L0 250.86V464c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V250.86L302.86 401.94c-14.02 10.12-30.44 15.19-46.86 15.19zm237.61-254.18c-8.85-6.94-17.24-13.47-29.61-22.81V96c0-26.51-21.49-48-48-48h-77.55c-3.04-2.2-5.87-4.26-9.04-6.56C312.6 29.17 279.2-.35 256 0c-23.2-.35-56.59 29.17-73.41 41.44-3.17 2.3-6 4.36-9.04 6.56H96c-26.51 0-48 21.49-48 48v44.14c-12.37 9.33-20.76 15.87-29.61 22.81A47.995 47.995 0 0 0 0 200.72v10.65l96 69.35V96h320v184.72l96-69.35v-10.65c0-14.74-6.78-28.67-18.39-37.77z"></path></svg><!-- <i class="fas fa-envelope-open-text font-20"></i> --></span><span class="pad-10 font-15"> info@achieversit.com</span>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>  
+</div>  </footer>
+</body>
+</html>

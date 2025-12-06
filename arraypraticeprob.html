@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+    // const array=[10,20,30];
+
+
+
+    // array[2]=99;
+    // console.log(array);
+
+
+    // const array=[1,2,3,4,5];
+
+    //   console.log(array[array.length-1]);
+    
+
+    // function arrayswap(array){
+    //   const lastindex=array[array.length-1];
+
+    //   array[array.length-1]=array[0];
+    //   array[0]=lastindex;
+    //   console.log(array);
+
+    // }
+    // const array=[1,2,3,4,5];
+
+    // arrayswap(array);
+
+
+    // for(let i=0;i<11;i++){
+    //   if(i%2==0){
+    //     console.log(i);
+    //   }
+    // }
+
+
+    // for(let i=5;i>=0;i--){
+    //   console.log(i);
+    // }
+    // let i=5;
+    // while(i>=0){
+    //   console.log(i);
+    //   i--;
+    // }
+
+    // const array=[1,2,3];
+    // let array3=[];
+    // for(let i=0;i<array.length;i++){
+    //   array3.push(array[i]+1);
+    //   console.log(array3);
+    // }
+
+    // function fun(array,num){
+    //   let result=[];
+    //   for(let i=0;i<array.length;i++){
+    //     result.push(array[i]+num);
+    //   }
+    //   console.log(result);
+    // }
+    // fun([-2,4,65,7],2);
+
+    // function fun(array,array2){
+    //   let result=[];
+    //   for(let i=0;i<array.length;i++){
+    //     result.push(array[i]+array2[i]);
+    //   }
+    //   console.log(result);
+    // }
+    // fun([-2,4,65,7],[1,2,3,8]);
+
+    // let array=[-1,-9,-9,-3];
+    // let count=0;
+    // for(let i=0;i<array.length;i++){
+    //   if(array[i]>0){
+    //     count++;
+    //   }
+
+      
+    
+    // }console.log(count);
+    let max=0;
+    let min=0;
+    function findmaxmin(array){
+      for(let i=0;i<array.length;i++){
+        if(max<array[i]){
+
+          max=array[i];
+        }
+        else{
+          max=max;
+        }
+
+        if(min>array[i]){
+          min=array[i];
+        }
+        else{
+          min=min;
+        }
+
+      }
+      console.log(min);
+      console.log(max);
+    }
+    findmaxmin([344,577,7,83,221]);
+
+  </script>
+  
+</body>
+</html>

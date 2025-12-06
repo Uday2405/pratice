@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .js-game{
+      background-color: black;
+      color: white;
+
+    }
+    .botton{
+      background-color: rgb(230, 230, 230);
+      font-size: 15px;
+        cursor: pointer;
+    }
+ 
+  </style>
+</head>
+<body>
+
+  <button onclick="fun('.js-button');" class="button js-button">Gaming</button>
+
+  <button onclick="fun('.js-button1');" class="button js-button1">Music</button>
+
+  <button onclick="fun('.js-button2');" class="button js-button2">Tech</button>
+
+  <script>
+    function fun(value){
+      let buttonelement=document.querySelector(value);
+    
+      if(buttonelement.classList.contains('js-game')===false){
+
+        remove();
+        buttonelement.classList.add('js-game');
+      }
+      else{
+        buttonelement.classList.remove('js-game');
+
+      }
+    }
+
+      function remove(){
+        const previousButton = document.querySelector('.js-game');
+        if (previousButton) {
+          previousButton.classList.remove('js-game');
+        }
+      }
+       
+    
+  </script>
+  
+</body>
+</html>

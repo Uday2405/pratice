@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+
+  <script>
+    // const ar1=[1,2,3];
+    // const ara2=ar1.slice();
+    // ara2.push(2);
+    // console.log(ara2);
+    // console.log(ar1);
+
+
+    // const array1=['hello','world','search','good','search'];
+
+    // const arrar2=['not','found'];
+    // for(let i=0;i<array1.length;i++){
+    //   if(array1[i]==='search'){
+    //     console.log(i);
+    //     break;
+    //   }
+     
+    // }
+
+    // let index=-1;
+    // for(let i=0;i<arrar2.length;i++){
+    //   if(arrar2[i]==='search'){
+    //     index=1;
+    //     break;
+    //   }
+    // }
+    // console.log(index);
+
+
+
+    // let arrayj=['green','pink','yellow','red'];
+
+    // let index;
+    // function fun(array,color){
+    // for(let i=0;i<array.length;i++){
+    //   if(array[i]===color){
+    //     index=i;
+    //     return i;
+    
+    //   }
+    //   else if(array[i]!==color){
+    //     return -1;
+
+    //   }
+
+    // }
+    // }
+    // console.log(fun(arrayj,'red'));
+
+
+
+
+  //   let array=['egg','rice','curd','egg','egg'];
+  //   let result=[];
+  //   function fun(array,item){
+  //   for(let i=0;i<array.length;i++){
+  //     if(array[i]===item){
+  //       continue;
+  //     }
+  //     result.push(array[i]);
+      
+  //   }
+  // }
+  // fun(array,'rice');
+  //   console.log(result);
+
+  //   let array=['egg','rice','curd','egg','egg'];
+  //   let result=[];
+  //   function removeEgg(array){
+  //   for(let i=0;i<array.length;i++){
+  //     if(array[i]==='egg'){
+  //       continue;
+  //     }
+  //     result.push(array[i]);
+      
+  //   }
+  //   return result;
+  // }
+  // // fun(array,'rice');
+    
+  //   console.log(removeEgg(['egg', 'apple', 'egg', 'egg', 'ham']));
+
+  //   let result;
+  // for(let i=1;i<21;i++){
+  //   if(i%3===0&i%5===0){
+  //     result='fizzbuzz';
+  //   }
+  //   else if(i%5===0){
+  //     result='buzz';
+  //   }
+  //   else if(i%3===0){
+  //     result='fizz';
+  //   }
+  //   else{
+  //     result=i
+  //   }console.log(result);
+  // }
+
+
+
+//   const foods=['egg','dry','apple','ham','egg','jully','egg','jully'];
+
+//   const removeEgg=foods.slice();
+//     let store=[];
+//     function fun(array){
+//   for(let i=0;i<array.length;i++){
+//     if(array[i]==='egg'){
+//       continue;
+//     }
+//     else{
+//       store.push(array[i]);
+//     }
+//   }
+//   console.log(store);
+// }
+// fun(removeEgg);
+// console.log(foods);
+// console.log(removeEgg);
+
+
+
+const foods=['egg','dry','apple','ham','egg','jully','egg','jully'];
+let store=[];
+// function fun(array){
+//   for(let i=0;i<array.length;i++){
+//     if(!store.includes(array[i])){
+//       store.push(array[i]);
+   
+//     }
+//   }
+// }
+// fun(foods);
+// console.log(store);
+let eggs=0;
+// for(let i=0;i<foods.length;i++){
+  
+//   if(foods[i]==='egg' && eggs<2){
+//     eggs++;
+//     continue
+//   }
+//   else{
+//     store.push(foods[i]);
+//   }
+// }
+// console.log(store);
+
+// for(let i=0;i<foods.length;i++){
+//   if(foods[i]==='egg'){
+//     if(eggs<2){
+//       store.push(foods[i]);
+//       eggs++;
+//     }
+//     continue;
+//   }
+//   store.push(foods[i]);
+// }
+// console.log(store);
+
+
+let reversedFood=foods.reverse();
+
+
+for(let i=0;i<reversedFood.length;i++){
+  if(reversedFood[i]==='egg' && eggs<2){
+    eggs++;
+    continue;
+  }
+  store.push(reversedFood[i]);
+}
+console.log(store);
+  
+  
+    
+  </script>
+  
+</body>
+</html>

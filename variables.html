@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Cart Quantity</h1>
+
+  <button onclick="
+  alert(Quantity);
+  ">showQuantity</button>
+
+  <button onclick="
+  calculation(1);
+  
+  ">Add to cart</button>
+
+  <button onclick="
+  calculation(2);
+  ">+2</button>
+  
+  <button onclick="
+  // Quantity=Quantity+3;
+  calculation(3);
+  ">+3</button>
+
+  <button onclick="
+  calculation(-1);
+  ">-1</button>
+
+  <button onclick="
+  Quantity+=4;
+  alert(Quantity);
+  ">+4</button>
+
+  <button onclick="
+  calculation(5);
+  ">+5</button>
+
+  <button onclick="
+  calculation(-2);
+  ">-2</button>
+
+  <button onclick="
+  calculation(-3);
+  ">-3</button>
+
+  <button onclick="
+  Quantity=Quantity*0;
+  ">Reset cart</button>
+
+  <Script>
+    let Quantity=0;
+    function calculation(number){
+      if(Quantity+number>=10){
+        alert('Cart is full');
+        return;
+      }else if(Quantity+number<0){
+        alert('Not enough');
+        
+      
+       
+        
+      }else{
+        Quantity+=number;
+        alert(Quantity);
+      }
+    }
+
+
+
+
+
+    // let name='Uday';
+
+    // console.log(`My name is ${name}`);
+    // let cost=0;
+
+    // cost=5+2*3+9;
+    // console.log(`Total cost: ${cost}`);
+    // let tax=cost*0.1;
+    // console.log(`Total tax:$${tax}`);
+    // console.log(`Total cost(with 10% tax): ${cost+((cost)*0.1)}`);
+
+    // let TotalCost=cost+tax;
+
+    // console.log(`Total cost with tax: $${TotalCost}`)
+
+
+
+
+    // let Quantity=0;
+
+    // var CartQuantity=9;
+    // const var2=7;
+
+    // const message='udau';
+
+    // console.log(typeof message);
+    // console.log(typeof 'wur');
+    // console.log(typeof var2);
+    // console.log(var2);
+    // var2=8;
+    // console.log(var2);
+
+
+
+
+    /*
+    let cal=2+3;
+    console.log(cal+9);
+
+    let result=cal+8;
+    console.log(result);
+
+    let let1='hus';
+    console.log(let1);
+
+    let $jh='eue';
+    let _eu="j3";
+
+    console.log(_eu);
+
+    let1='dddd';
+    console.log(let1);
+    */
+
+  </Script>
+  
+</body>
+</html>

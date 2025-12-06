@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+<style>
+  .addtocart{
+    background-color: yellow;
+    width: 200px;
+    height: 40px;
+    color: black;
+    border-radius: 20px;
+    border: none;
+    font-size: 18px;
+    font-weight: 200;
+  }
+  .requestnow{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    height: 40px;
+    width: 100px;
+    margin-right: 20px;
+  }
+  .later{
+    border: none;
+    background-color: gray rgb(220, 220, 220);
+    color: black;
+    height: 40px;
+    width: 150px;
+    border-radius: 5px;
+  }
+  .is-subscribed{
+    background-color: black;
+    color: white;
+  }
+
+</style>
+</head>
+
+<body>
+
+  <button class="addtocart">Add to cart</button>
+
+
+  <button class="requestnow">Request Now</button>
+
+  <button class="later">Schedule for later</button>
+
+  <button class="js-button">Test</button>
+
+  <button onclick="fun();"  class="js-subscribe">Subscribe</button>
+  <script>
+
+    function fun(){
+    let subelement=document.querySelector('.js-subscribe');
+    if(subelement.innerHTML==='Subscribe'){
+      subelement.innerHTML='Subscribed';
+      subelement.classList.add('is-subscribed');
+    }
+    else{
+      subelement.innerHTML='Subscribe';
+      subelement.classList.remove('is-subscribed');
+    }
+  }
+   
+
+  </script>
+</body>
+</html>

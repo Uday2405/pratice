@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p>Todo LIst</p>
+  <input type="text" class="js-element">
+  <button onclick="
+  onclicktodo();
+  ">Add</button>
+  <button onclick="fun();">remove</button>
+
+  <script>
+    let todoList=[];
+
+    function onclicktodo(){
+      let inputElement=document.querySelector('.js-element');
+      const value=inputElement.value;
+      todoList.push(value);
+      console.log(todoList);
+      inputElement.value='';
+
+    }
+    function fun(){
+
+      todoList.splice(todoList.length-1,1);
+      console.log(todoList);
+
+
+
+
+    }
+
+
+  </script>
+  
+</body>
+</html>

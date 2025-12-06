@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button class="js-element">9a</button>
+
+  <button class="js-9b">9b</button>
+
+
+  <button onclick="playerMove('Heads')">Heads</button>
+  <button onclick="playerMove('Tails')">Tails</button>
+  <p class="js-result"></p>
+  <input type="text" placeholder="Enter Your Name:" class="js-input" onkeydown="onkeykey(event);">
+  <button onclick="submit();">submit</button>
+  <p class="js-para"></p>
+
+
+  <input type="text" class="js-onkeyyy" onkeyup="onkeyupp()">
+  <p class="js-onnnn"></p>
+
+
+  <script>
+
+    
+    function onkeyupp(){
+      let onnnnElement=document.querySelector('.js-onnnn');
+      let onkeyyyElement=document.querySelector('.js-onkeyyy');
+      onnnnElement.innerHTML=onkeyyyElement.value;
+    }
+  
+
+
+    let numberElement=document.querySelector('.js-element');
+    const buttonn=numberElement;
+    console.log(buttonn);
+    let numElement=document.querySelector('.js-9b');
+    numElement.innerHTML='9b-done';
+    console.log(numElement);
+
+    let resultElement=document.querySelector('.js-result');
+    function playerMove(guess){
+      if(guess==='Heads'){
+        resultElement.innerHTML='You chose:Heads';
+      }else{
+        resultElement.innerHTML='You chose:Tails';
+      }
+    }
+
+    let inputElement=document.querySelector('.js-input');
+    let paraElement=document.querySelector('.js-para');
+
+    function onkeykey(event){
+      if(event.key==='Enter'){
+        submit();
+      }
+    }
+    
+    function submit(){
+      const name=inputElement.value;
+      paraElement.innerHTML=`Your Name is:${name}`;
+    }
+
+
+
+
+  </script>
+</body>
+</html>

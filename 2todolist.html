@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+
+  <input type="text" class="js-input">
+  <button onclick="fun();">Add</button>
+  <p class="js-p"></p>
+  <button>hello
+    
+  </button>
+
+  <script>
+    let Arry=['washing'];
+    let storeList='';
+    function fun(){
+      const inputElement=document.querySelector('.js-input');
+      const value=inputElement.value;
+      Arry.push(value);
+      const pElement=document.querySelector('.js-p');
+      let html = "";
+      for (let i = 0; i < Arry.length; i++) {
+        html += Arry[i] + "<br>";
+      }
+
+      pElement.innerHTML = html;
+
+      inputElement.value = "";
+    
+      
+    }
+  </script>
+
+  
+</body>
+</html>

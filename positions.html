@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+
+    .static{
+      background-color: pink;
+      position: static;
+      top: 120px;
+      
+
+    }
+    .absolute{
+      background-color: gray;
+      position: absolute;
+      top:120px;
+      z-index: 1024;
+    }
+    .realtive{
+      background-color: violet;
+      position: relative;
+      top:0px;
+    }
+    div{
+      border:2px solid red;
+      margin-bottom: 2px;
+    }
+    body{
+      margin: 0;
+      height: 9002px;
+
+    }
+    .fixed{
+      background-color: skyblue;
+      /* top:0; */
+      position: fixed;
+      z-index: 1000;
+      right: 0px ;
+    }
+    P{
+      height: 10px;
+      padding: 0;
+      padding-right: 0;
+      margin: 0;
+    }
+    .sticky{
+      background-color: aqua;
+      position:sticky;
+      top: 0px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="static">Position:Static</div>
+  <div class="realtive">Position:relative</div>
+  <div class="absolute">Position:absolute</div>
+  <div class="fixed">Position:fixed
+  
+  </div>
+  <div class="sticky">Position:Sticky</div>
+
+
+  
+</body>
+</html>

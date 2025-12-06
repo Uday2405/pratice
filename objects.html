@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Objects</title>
+</head>
+<body>
+<button onclick="
+  fun();">clear</button>
+  <p class="js-message"></p>
+  <script>
+    // const product={
+    //   name:'socks',
+    //   price:150
+    // };
+    // console.log(product.name);
+    // product.name='ppp socks';
+    // console.log(product.name);
+
+    // console.log(typeof product);
+
+    // const product={
+    //   ['delivery-time']:'2-3 days',
+    //   rating:{
+    //     star:4.3,
+    //     count:77
+
+    //   },
+    //   price:4000
+    // };
+
+    // console.log(product.rating.count);
+
+    // console.log(product['delivery-time']);
+
+    // const gg={
+    //   price:66,
+    //   fun:function fun2(){
+    //     console.log('rrrr');
+
+    //   },
+    //   cost:77
+    // }
+    // console.log(gg.fun);
+    // gg.fun();
+    // let product={
+    //   price:1700,
+    //   brand:{
+    //     name:'h&M',
+    //   },
+
+    // };
+    // console.log(product);
+
+    // const num=JSON.stringify(product);
+    // console.log(JSON.parse(num));
+    // console.log(product);
+
+    // let num=Math.floor(Math.random()*11);
+    // // let num2=Math.floor(Math.random()*(10-5)+5);
+    // // let num3=Math.floor(Math.random()*(3-1+1))+1;
+    
+
+    // let num3=Math.floor(Math.random()*(5-1+1))+1;
+    // console.log(num3);
+
+    // let num=null;
+    // console.log(num);
+    // let num1;
+    // console.log(num1);
+
+    // let String='gggg';
+    // console.log(String.length);
+    // console.log(String.toUpperCase());
+
+    // num=3.144444444;
+    // console.log(num.toFixed(2));
+
+
+    // const obj1={
+    //   par:9099,
+    // };
+    // obj1.par='message';
+    // const obj2=obj1;
+    // console.log(obj2);
+
+    // const obj3={
+    //   par:'message',
+
+    // };
+
+    // console.log(obj3);
+
+    // console.log(obj1==obj3);
+    // console.log(obj1===obj2);
+
+
+    // const obj4={
+    //   message:'string',
+    // };
+    // // const message=obj4.message;
+
+    // const {message}=obj4;
+    // console.log(message);
+
+    // const obj5={
+    //   message,
+    // }
+
+    // console.log(obj5);
+
+
+    // const obj8={
+    //   price:200,
+    //   method:function method(){
+    //     let String='method';
+    //   }
+    // }
+    // console.log(obj8.method);
+
+
+    const Amason={
+      name:'BasketBall',
+      price:2095,
+      ['Delivery-time']:'2-3 days',
+    };
+
+    Amason.price+=500;
+
+    console.log(Amason['Delivery-time']);
+
+
+
+    const p1={
+      name:'h&m',
+      price:2000,
+
+    };
+    const p2={
+      name:'h&m',
+      price:2000,
+    };
+    function compareproduct(p1,p2){
+      if(p1.price<p2.price){
+        return 'p1 has less expensive';
+      }
+      else if (p1.price>p2.price){
+        return p2;
+      }
+
+    }
+
+
+    console.log(compareproduct(p1,p2));
+
+
+    const p3={
+      name:'h&m',
+      price:2000,
+
+    };
+    const p4={
+      name:'h&m',
+      price:2000,
+    };
+    const p5=p3;
+
+    function isProductSame(p3,p5){
+      if(p3===p5){
+        return true
+      }
+      else {
+        return false
+      }
+    }
+    console.log(isProductSame(p3,p5));
+
+
+    let string='GOOD MORNING!';
+
+    console.log(string.toLowerCase());
+
+
+    let val='test';
+
+
+    String(26);
+
+    console.log('25'-3);
+
+
+    console.log(val.repeat(3));
+
+
+    function fun(){
+    let messageElement=document.querySelector('.js-message');
+    if(messageElement.innerHTML===''){
+    messageElement.innerHTML='Hello baby!';
+    }else{
+      messageElement.innerHTML='';
+    }
+    }
+
+    window.document.body.innerHTML='hello';
+
+
+
+
+
+  </script>
+</body>
+</html>

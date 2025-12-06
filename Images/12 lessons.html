@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button onclick="
+  fun();
+    
+    " class="js-button">Start</button>
+
+
+  <script>
+    // let add=function adding(){
+    //   console.log(2+3);
+    // }
+    // add();
+    // add();
+
+    function fun(){
+      let buttonElement=document.querySelector('.js-button');
+      if(buttonElement.innerHTML==='Start'){
+        setTimeout(function(){
+          buttonElement.innerHTML='Saved';
+        },1000)
+      }
+      else{
+        buttonElement.innerHTML='Start';
+      }
+    }
+
+  </script>
+  
+</body>
+</html>

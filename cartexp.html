@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <button onclick="
+    show();
+    ">Show Quantity</button>
+  <button onclick="
+  updatecart(1);
+  ">Add to cart</button>
+  <button onclick="
+  updatecart(2);
+  ">+2</button>
+
+  <button onclick="
+  updatecart(3);
+  ">+3</button>
+  <button onclick="
+  updatecart(4);
+  ">+4</button>
+  <button onclick="
+  updatecart(5);
+  ">+5</button>
+  <button onclick="
+  removefromcart(1);
+  ">Remove from cart</button>
+  <button onclick="
+  removefromcart(2);
+  ">-2</button>
+  <button onclick="
+  removefromcart(3);
+  ">-3</button>
+
+  <p class="js-show"></p>
+
+  <script>
+    let Quantity= JSON.parse(localStorage.getItem('cart'))|| 0 ;
+    let showElement=document.querySelector('.js-show');
+    function updatecart(value){
+      
+      if((Quantity+=value)<=10){
+      // Quantity+=value;
+      showElement.innerHTML=Quantity;
+      console.log(Quantity);
+      }else{
+        showElement.innerHTML='Cart Is Full'
+        Quantity-=value;
+      }
+      storage();
+      
+
+    }
+    function removefromcart(value1){
+     
+      if((Quantity-=value1)>0){
+      // Quantity-=value;
+      
+      showElement.innerHTML=Quantity;
+      console.log(Quantity);
+      }else{
+        showElement.innerHTML='Cart has not enough';
+        Quantity+=value1;
+      }
+      storage();
+      
+
+    }
+    function show(){
+      showElement.innerHTML=Quantity;
+    }
+
+    function storage(){
+      localStorage.setItem('cart',JSON.stringify(Quantity));
+    }
+
+  </script>
+  
+</body>
+</html>

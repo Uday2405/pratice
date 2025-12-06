@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <button onclick="playGame('Heads')">Heads</button>
+  <button onclick="playGame('Tails')">Tails</button>
+  <button onclick="clearScore()">Clear</button>
+
+  <script>
+    let score = JSON.parse(localStorage.getItem('rel'));
+
+    if (score === null) {
+      score = { wins: 0, losse: 0 };
+    }
+
+    function playGame(guess) {
+      const num = Math.random();
+      let toss = num < 0.5 ? 'Heads' : 'Tails';
+      let result = guess === toss ? 'You Win' : 'You Lose';
+
+      if (result === 'You Win') score.wins++;
+      else score.losse++;
+
+      localStorage.setItem('rel', JSON.stringify(score));
+
+      alert(`Toss: ${toss}\n${result}\nWins: ${score.wins}, Losses: ${score.losse}`);
+    }
+
+    function clearScore() {
+      score.wins = 0;
+      score.losse = 0;
+      localStorage.setItem('rel', JSON.stringify(score));
+      alert("Score Cleared!");
+    }
+  </script>
+
+</body>
+</html>
